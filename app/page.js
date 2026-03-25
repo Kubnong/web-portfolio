@@ -136,7 +136,7 @@ export default function Home() {
           {/* <div className="h-70 w-px bg-gray-300 mx-4 justify-self-center"></div> เส้นแนวตั้ง */}
           <div className="flex flex-col items-center gap-y-5">
             <div className="text-[22px]">Backend</div>
-            <div className="flex flex-col font-normal text-[18px] items-center">
+            <div className="flex flex-col font-normal text-[16px] items-center">
               Languages
               <div className="grid grid-cols-3 gap-4">
                 <Image
@@ -192,17 +192,24 @@ export default function Home() {
               <div className="flex gap-4 justify-self-center">
                 <Image
                   src="https://cdn.worldvectorlogo.com/logos/nodejs.svg"
-                  width={100}
-                  height={30}
+                  width={80}
+                  height={20}
                   alt="Picture NodeJs"
-                  className="bg-gray-200 p-1 rounded"
+                  className="bg-gray-200 p-1 rounded object-contain"
                 />
                 <Image
                   src="https://cdn.worldvectorlogo.com/logos/express-109.svg"
-                  width={100}
-                  height={30}
+                  width={80}
+                  height={20}
                   alt="Picture ExpressJs"
-                  className="bg-gray-200 p-1 rounded"
+                  className="bg-gray-200 p-1 rounded object-contain"
+                />
+                <Image
+                  src="https://miro.medium.com/v2/1*V_Kow-0oz7yzfDLc_AMYcg.png"
+                  width={80}
+                  height={20}
+                  alt="Picture Spring boot"
+                  className="bg-gray-200 p-1 rounded object-contain"
                 />
               </div>
             </div>
@@ -268,6 +275,15 @@ export default function Home() {
                   className="object-contain"
                 />
               </div>
+              <div className="w-[50px] h-[50px] bg-gray-200 p-1 rounded flex items-center justify-center">
+                <Image
+                  src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg"
+                  width={50}
+                  height={30}
+                  alt="Picture Postgresql"
+                  className="object-contain"
+                />
+              </div>
             </div>
           </div>
           <div className="flex flex-col text-[22px] items-center gap-y-5">
@@ -312,26 +328,82 @@ export default function Home() {
                 alt="Picture Postman"
                 className="bg-gray-200 p-1 rounded"
               />
+              <Image
+                src="https://cdn.worldvectorlogo.com/logos/eclipse-11.svg"
+                width={50}
+                height={30}
+                alt="Picture Eclipse"
+                className="bg-gray-200 p-1 rounded"
+              />
+              <Image
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/VirtualBox_2024_Logo.svg/960px-VirtualBox_2024_Logo.svg.png"
+                width={50}
+                height={30}
+                alt="Picture Virtual Box"
+                className="bg-gray-200 p-1 rounded"
+              />
+              <Image
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/DBeaver_logo.svg/1280px-DBeaver_logo.svg.png"
+                width={50}
+                height={30}
+                alt="Picture Dbeaver"
+                className="bg-gray-200 p-1 rounded"
+              />
+              <div className="w-[50px] h-[50px] bg-gray-200 p-1 rounded flex items-center justify-center">
+                <Image
+                  src="https://cdn.prod.website-files.com/681c8426519d8db8f867c1e8/68821329161290c2dce9073b_MINIO_wordmark.svg"
+                  width={50}
+                  height={30}
+                  alt="Picture Minio"
+                  className="bg-gray-200 p-1 rounded"
+                />
+              </div>
+              <Image
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/PuTTY_Icon.svg/3840px-PuTTY_Icon.svg.png"
+                width={50}
+                height={30}
+                alt="Picture Putty"
+                className="bg-gray-200 p-1 rounded"
+              />
             </div>
           </div>
         </div>
       </div>
       <hr className="w-350 my-4 border-gray-300 justify-self-center" />
-      {/*Experiences*/}
-      <div id='experiences' className="flex flex-col items-center py-5 scroll-mt-14">
-        <div className="flex gap-1 font-bold text-[25px] items-center justify-center">
-          <Rocket className="size-8" />
-          Experiences
-        </div>
-        <div className="flex items-center gap-4">
-          <div>
-            <div>Botnoi Group</div>
-            <div>Apr 2025 - Jun 2025 (2month)</div>
-          </div>
-          <hr className="w-20 md:w-10"/>
-          <div>Mobile Application Developer (Internship)</div>
-        </div>
+      {/*Experiences*/} 
+      <div id="experiences" className="flex flex-col items-center py-5 scroll-mt-14 gap-8">
+      <div className="flex gap-2 font-bold text-[25px] items-center justify-center">
+        <Rocket className="size-8 text-blue-600" />
+        Experiences
       </div>
+      <div className="flex flex-col gap-6 w-full max-w-4xl px-4">
+
+        {/* Botnoi */}
+        <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
+          <div className="w-full md:w-[300px] shrink-0">
+            <div className="font-semibold text-lg text-white">Botnoi Group</div>
+            <div className="text-sm text-gray-500">Apr 2025 - Jun 2025 (2 months)</div>
+          </div>
+          <hr className="hidden md:block w-10 border-t-2 border-gray-300 shrink-0" />
+          <div className="font-medium text-white">
+            Mobile Application Developer (Internship)
+          </div>
+        </div>
+
+        {/* Innovative Software consulting */}
+        <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
+          <div className="w-full md:w-[300px] shrink-0">
+            <div className="font-semibold text-lg text-white">Innovative Software Consulting</div>
+            <div className="text-sm text-gray-500">Nov 2025 - Mar 2026 (4 months)</div>
+          </div>
+          <hr className="hidden md:block w-10 border-t-2 border-gray-300 shrink-0" />  
+          <div className="font-medium text-white">
+            Java Full Stack Developer (Internship)
+          </div>
+        </div>
+
+      </div>
+    </div>
       <hr className="w-350 my-4 border-gray-300 justify-self-center" />
       {/*Works*/}
       <div id='works' className="flex flex-col items-center py-5 gap-2 scroll-mt-14">

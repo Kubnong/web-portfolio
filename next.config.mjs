@@ -7,6 +7,16 @@ const nextConfig = {
         hostname: 'encrypted-tbn0.gstatic.com',
         pathname: '/images/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'miro.medium.com',
+        pathname: '/v2/**',
+      },
+      {
+        protocol: 'https',
+        hostname: 'upload.wikimedia.org',
+        pathname: '/wikipedia/**',
+      },
     ],
   },
 };

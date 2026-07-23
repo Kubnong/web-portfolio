@@ -1,6 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Lightbulb, Rocket, GraduationCap, Trophy, BriefcaseBusiness } from "lucide-react";
+import {
+  Lightbulb,
+  Rocket,
+  GraduationCap,
+  Trophy,
+  BriefcaseBusiness,
+} from "lucide-react";
 import SwiperComponent from "@/component/SwiperComponent";
 
 export default function Home() {
@@ -10,13 +16,11 @@ export default function Home() {
       <div className="hidden md:flex items-center justify-center gap-x-150">
         <div className="text-[25px] font-bold">PHATTHARAPONG</div>
         <div className="flex gap-5 font-semi text-[20px]">
-          <a href='#skills'>
-            Skills
-          </a>
-          <a href='#experiences'>Experiences</a>
-          <a href='#works'>Works</a>
-          <a href='#education'>Education</a>
-          <a href='#awards'>Awards & Certificate</a>
+          <a href="#skills">Skills</a>
+          <a href="#experiences">Experiences</a>
+          <a href="#works">Works</a>
+          <a href="#education">Education</a>
+          <a href="#awards">Awards & Certificate</a>
         </div>
       </div>
       {/*Introduce and Picture*/}
@@ -71,7 +75,10 @@ export default function Home() {
       <hr className="w-350 my-4 border-gray-300 justify-self-center" />
       {/*Skills*/}
       <div className="flex flex-col items-center justify-center py-5 gap-y-5">
-        <div id='skills' className="flex gap-1 font-bold text-[30px] items-center justify-center scroll-mt-14">
+        <div
+          id="skills"
+          className="flex gap-1 font-bold text-[30px] items-center justify-center scroll-mt-14"
+        >
           <Lightbulb className="size-8" />
           Skills
         </div>
@@ -189,27 +196,34 @@ export default function Home() {
             </div>
             <div className="flex flex-col font-normal text-[18px] items-center">
               Framework
-              <div className="flex gap-4 justify-self-center">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 justify-items-center">
                 <Image
-                  src="https://cdn.worldvectorlogo.com/logos/nodejs.svg"
+                  src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg"
                   width={80}
-                  height={20}
-                  alt="Picture NodeJs"
-                  className="bg-gray-200 p-1 rounded object-contain"
+                  height={80}
+                  alt="NodeJs Logo"
+                  className="w-[50px] h-[50px] bg-gray-200 p-2 rounded-lg object-contain"
                 />
                 <Image
                   src="https://cdn.worldvectorlogo.com/logos/express-109.svg"
                   width={80}
-                  height={20}
-                  alt="Picture ExpressJs"
-                  className="bg-gray-200 p-1 rounded object-contain"
+                  height={80}
+                  alt="ExpressJs Logo"
+                  className="w-[50px] h-[50px] bg-gray-200 p-2 rounded-lg object-contain"
                 />
                 <Image
-                  src="https://miro.medium.com/v2/1*V_Kow-0oz7yzfDLc_AMYcg.png"
+                  src="https://cdn.worldvectorlogo.com/logos/spring-3.svg"
                   width={80}
-                  height={20}
-                  alt="Picture Spring boot"
-                  className="bg-gray-200 p-1 rounded object-contain"
+                  height={80}
+                  alt="Spring Boot Logo"
+                  className="w-[50px] h-[50px] bg-gray-200 p-2 rounded-lg object-contain"
+                />
+                <Image
+                  src="https://cdn.worldvectorlogo.com/logos/fastapi-1.svg"
+                  width={80}
+                  height={80}
+                  alt="FastAPI Logo"
+                  className="w-[50px] h-[50px] bg-gray-200 p-2 rounded-lg object-contain"
                 />
               </div>
             </div>
@@ -370,53 +384,77 @@ export default function Home() {
         </div>
       </div>
       <hr className="w-350 my-4 border-gray-300 justify-self-center" />
-      {/*Experiences*/} 
-      <div id="experiences" className="flex flex-col items-center py-5 scroll-mt-14 gap-8">
-      <div className="flex gap-2 font-bold text-[25px] items-center justify-center">
-        <Rocket className="size-8 text-blue-600" />
-        Experiences
-      </div>
-      <div className="flex flex-col gap-6 w-full max-w-4xl px-4">
-
-        {/* Botnoi */}
-        <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
-          <div className="w-full md:w-[300px] shrink-0">
-            <div className="font-semibold text-lg text-white">Botnoi Group</div>
-            <div className="text-sm text-gray-500">Apr 2025 - Jun 2025 (2 months)</div>
+      {/*Experiences*/}
+      <div
+        id="experiences"
+        className="flex flex-col items-center py-5 scroll-mt-14 gap-8"
+      >
+        <div className="flex gap-2 font-bold text-[25px] items-center justify-center">
+          <Rocket className="size-8 text-blue-600" />
+          Experiences
+        </div>
+        <div className="flex flex-col gap-6 w-full max-w-4xl px-4">
+          {/* Botnoi */}
+          <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
+            <div className="w-full md:w-[300px] shrink-0">
+              <div className="font-semibold text-lg text-white">
+                Botnoi Group
+              </div>
+              <div className="text-sm text-gray-500">
+                Apr 2025 - Jun 2025 (2 months)
+              </div>
+            </div>
+            <hr className="hidden md:block w-10 border-t-2 border-gray-300 shrink-0" />
+            <div className="font-medium text-white">
+              Mobile Application Developer (Internship)
+            </div>
           </div>
-          <hr className="hidden md:block w-10 border-t-2 border-gray-300 shrink-0" />
-          <div className="font-medium text-white">
-            Mobile Application Developer (Internship)
+
+          {/* Innovative Software consulting */}
+          <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
+            <div className="w-full md:w-[300px] shrink-0">
+              <div className="font-semibold text-lg text-white">
+                Innovative Software Consulting
+              </div>
+              <div className="text-sm text-gray-500">
+                Nov 2025 - Mar 2026 (4 months)
+              </div>
+            </div>
+            <hr className="hidden md:block w-10 border-t-2 border-gray-300 shrink-0" />
+            <div className="font-medium text-white">
+              Java Full Stack Developer (Internship)
+            </div>
+          </div>
+
+          {/* Union nifco */}
+          <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
+            <div className="w-full md:w-[300px] shrink-0">
+              <div className="font-semibold text-lg text-white">
+                Union Nifco
+              </div>
+              <div className="text-sm text-gray-500">July 2026 - Present</div>
+            </div>
+            <hr className="hidden md:block w-10 border-t-2 border-gray-300 shrink-0" />
+            <div className="font-medium text-white">Programmer (Full-time)</div>
           </div>
         </div>
-
-        {/* Innovative Software consulting */}
-        <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
-          <div className="w-full md:w-[300px] shrink-0">
-            <div className="font-semibold text-lg text-white">Innovative Software Consulting</div>
-            <div className="text-sm text-gray-500">Nov 2025 - Mar 2026 (4 months)</div>
-          </div>
-          <hr className="hidden md:block w-10 border-t-2 border-gray-300 shrink-0" />  
-          <div className="font-medium text-white">
-            Java Full Stack Developer (Internship)
-          </div>
-        </div>
-
       </div>
-    </div>
       <hr className="w-350 my-4 border-gray-300 justify-self-center" />
       {/*Works*/}
-      <div id='works' className="flex flex-col items-center py-5 gap-2 scroll-mt-14">
+      <div
+        id="works"
+        className="flex flex-col items-center py-5 gap-2 scroll-mt-14"
+      >
         <div className="flex gap-1 text-[25px]">
-          <BriefcaseBusiness className="size-8"/>
+          <BriefcaseBusiness className="size-8" />
           Works
         </div>
         <div className="flex flex-col lg:flex-row gap-3 p-2">
           <div className="flex flex-col bg-[#474747e3] rounded-2xl p-3">
             <Image
-              src="/Proj_java.png" 
-              width={450} 
-              height={100} 
+              src="/Proj_java.png"
+              width={450}
+              height={100}
               alt="Proj_java"
               className="object-contain bg-white rounded-lg opacity-80"
             />
@@ -430,16 +468,14 @@ export default function Home() {
               <div className="flex font-bold text-[18px] justify-center text-blue-300">
                 Technologies
               </div>
-              <div className="text-[14px]">
-                Java
-              </div>
+              <div className="text-[14px]">Java</div>
             </div>
-          </div>   
+          </div>
           <div className="flex flex-col bg-[#474747e3] rounded-2xl p-3">
             <Image
-              src="/Proj_web.png" 
-              width={500} 
-              height={100} 
+              src="/Proj_web.png"
+              width={500}
+              height={100}
               alt="Proj_java"
               className="object-contain bg-white rounded-lg opacity-80"
             />
@@ -448,7 +484,7 @@ export default function Home() {
                 Web Portfolio
               </div>
               <div className="text-[14px] text-gray-400">
-                Phattharapong Rodyo personal web portfolio 
+                Phattharapong Rodyo personal web portfolio
               </div>
               <div className="flex font-bold text-[18px] justify-center text-blue-300">
                 Technologies
@@ -460,9 +496,9 @@ export default function Home() {
           </div>
           <div className="flex flex-col bg-[#474747e3] rounded-2xl p-3">
             <Image
-              src="/Proj_Mobile.png" 
-              width={450} 
-              height={100} 
+              src="/Proj_Mobile.png"
+              width={450}
+              height={100}
               alt="Proj_Easywork"
               className="object-contain bg-white rounded-lg opacity-80"
             />
@@ -471,7 +507,8 @@ export default function Home() {
                 Mobile Project Easywork
               </div>
               <div className="text-[14px] text-gray-400 ">
-                Application for find freelancer or for freelancers to post<br/>
+                Application for find freelancer or for freelancers to post
+                <br />
                 the services they offer and are available to work on.
               </div>
               <div className="flex font-bold text-[18px] justify-center text-blue-300">
@@ -486,7 +523,10 @@ export default function Home() {
       </div>
       <hr className="w-350 my-4 border-gray-300 justify-self-center" />
       {/*Education*/}
-      <div id='education' className="flex flex-col items-center py-5 scroll-mt-14">
+      <div
+        id="education"
+        className="flex flex-col items-center py-5 scroll-mt-14"
+      >
         <div className="flex gap-1 text-[25px]">
           <GraduationCap className="size-8" />
           Education
@@ -508,12 +548,15 @@ export default function Home() {
       </div>
       <hr className="w-350 my-4 border-gray-300 justify-self-center" />
       {/*Awards & Certificate*/}
-      <div id='awards' className="flex flex-col items-center py-5 gap-y-5 scroll-mt-14">
+      <div
+        id="awards"
+        className="flex flex-col items-center py-5 gap-y-5 scroll-mt-14"
+      >
         <div className="flex gap-1 text-[25px]">
           <Trophy className="size-8" />
           Awards & Certificate
         </div>
-        <SwiperComponent/>
+        <SwiperComponent />
         <div className="flex flex-col md:flex-row gap-x-10 gap-y-5">
           <div className="flex flex-col justify-center items-center gap-y-2">
             <Image
@@ -522,9 +565,7 @@ export default function Home() {
               height={100}
               alt="Cert_Botnoi"
             />
-            <div>
-              Mobile Application Developer (Botnoi)
-            </div>
+            <div>Mobile Application Developer (Botnoi)</div>
           </div>
           <div className="flex flex-col justify-center items-center gap-y-2">
             <Image
@@ -533,20 +574,11 @@ export default function Home() {
               height={100}
               alt="Cert_Frontend"
             />
-            <div>
-              HTML to React
-            </div>
+            <div>HTML to React</div>
           </div>
           <div className="flex flex-col justify-center items-center gap-y-2">
-            <Image 
-              src="/Cert_Ai.jpg" 
-              width={350} 
-              height={100} 
-              alt="Cert_Ai" 
-            />
-            <div>
-              Ai For thai
-            </div>
+            <Image src="/Cert_Ai.jpg" width={350} height={100} alt="Cert_Ai" />
+            <div>Ai For thai</div>
           </div>
         </div>
       </div>

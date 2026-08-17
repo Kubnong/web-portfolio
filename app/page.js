@@ -493,9 +493,10 @@ export default function Home() {
         </div>
         <div className="flex flex-col gap-y-5">
           <div>
-            <div>2022 - Present</div>
+            <div>2022 - 2026</div>
             <div>Bachelor of Science Program in Computer Science</div>
             <div>Kasetsart University Kamphaeng Saen Campus</div>
+            <div>GPAX 3.81</div>
           </div>
           <hr className="w-95" />
           <div>
@@ -546,6 +547,30 @@ export default function Home() {
             />
             <div>
               Ai For thai
+            </div>
+          </div>
+        </div>
+        <div className="flex flex-col md:flex-row gap-x-10 gap-y-5">
+          <div className="flex flex-col justify-center items-center gap-y-2">
+            <Image
+              src="/AUCC_Presenter.png"
+              width={350}
+              height={100}
+              alt="AUCC_Presenter"
+            />
+            <div>
+              เกียรติบัตรผู้นำเสนอผลงานวิจัย AUCC 2026
+            </div>
+          </div>
+          <div className="flex flex-col justify-center items-center gap-y-2">
+            <Image
+              src="/Gosoft_GenAICloud_Kiro.png"
+              width={350}
+              height={100}
+              alt="Gosoft_GenAICloud_Kiro"
+            />
+            <div>
+              เกียรติบัตร Gosoft GenAI Cloud with Kiro
             </div>
           </div>
         </div>

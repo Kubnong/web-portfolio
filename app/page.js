@@ -402,6 +402,18 @@ export default function Home() {
           </div>
         </div>
 
+        {/* Union nifco */}
+        <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
+          <div className="w-full md:w-[300px] shrink-0">
+            <div className="font-semibold text-lg text-white">
+              Union Nifco
+            </div>
+            <div className="text-sm text-gray-500">July 2026 - Present</div>
+          </div>
+          <hr className="hidden md:block w-10 border-t-2 border-gray-300 shrink-0" />
+          <div className="font-medium text-white">Programmer (Full-time)</div>
+        </div>
+
       </div>
     </div>
       <hr className="w-350 my-4 border-gray-300 justify-self-center" />
